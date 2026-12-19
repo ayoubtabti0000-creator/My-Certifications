@@ -1,39 +1,16 @@
-# 🏆 My Professional Certifications
+## 🏆 IBM Professional Certificate
 
-Welcome to my certifications portfolio! This repository showcases my professional certifications, technical achievements, and continuous learning journey in Data Analysis and Artificial Intelligence.
+### Data Analysis Using Python
 
-## 📜 Certifications
+**Issued by:** IBM
 
-### 1. IBM – Data Analysis Using Python
+**Issue Date:** December 16, 2026
 
-- **Organization:** IBM
-- **Issue Date:** December 16, 2026
-- **Domain:** Data Analysis
-- **Technology:** Python
-- **Level:** Intermediate
+**Level:** Intermediate
 
-**Skills & Knowledge:**
-- Data Analysis using Python
-- Data Manipulation
-- Data Processing
-- Analytical Skills
+**Skills:** Python, Data Analysis, Data Manipulation.
 
-📄 **Certificate:** [View PDF Certificate](Attestation_IBM_Data_Analysis.pdf)
+📄 [View Certificate (PDF)](Attestation_IBM_Data_Analysis.pdf)
 
-🔗 **Credential Verification:** [Verify on Credly](https://www.credly.com/badges/f6c550fa-57a6-4d46-8240-3c3a69230261)
+🏅 [Verify Certificate on Credly](https://www.credly.com/badges/f6c550fa-57a6-4d46-8240-3c3a69230261/public_url)
 
----
-
-## 🎯 Professional Goals
-
-I am continuously improving my technical skills and expanding my knowledge in:
-
-- Python Programming
-- Data Analysis & Data Visualization
-- SQL & Database Management
-- Power BI & Business Intelligence
-- Artificial Intelligence & Machine Learning
-
----
-
-*Committed to continuous learning, professional growth, and transforming data into meaningful insights.*
